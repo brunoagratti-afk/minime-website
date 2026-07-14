@@ -1,0 +1,12 @@
+{
+  "name": "entrega-final",
+  "version": "1.0.0",
+  "private": true,
+  "devDependencies": {
+    "sass": "^1.80.0"
+  },
+  "scripts": {
+    "build:sass": "sass sass/styles.sass css/main.css",
+    "watch:sass": "sass --watch sass/styles.sass:css/main.css"
+  }
+}
